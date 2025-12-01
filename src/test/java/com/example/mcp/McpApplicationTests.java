@@ -10,7 +10,7 @@ class McpApplicationTests {
 
 	@Test
 	void contextLoads() {
-		assertThat(true).isTrue();
+		assertThat(2+2).isEqualTo(4);
 	}
 
 }
